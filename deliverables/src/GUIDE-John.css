@@ -1,0 +1,10 @@
+/* Guides: code blocks must never wrap, so pasted lines stay intact. */
+body { font-size: 11.5pt; }
+pre { white-space: pre; font-size: 8pt; overflow: visible; background: #f3f3f3; padding: 6px; border: 1px solid #ccc; }
+pre code { white-space: pre; }
+h1 { page-break-before: auto; }
+
+/* Keep rows, headings and short code blocks whole across pages. */
+tr { break-inside: avoid; }
+h1, h2, h3 { break-after: avoid; }
+pre { break-inside: avoid; }
